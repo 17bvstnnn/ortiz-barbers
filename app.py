@@ -241,8 +241,7 @@ with tab_chat:
             st.session_state.mensajes.append({"role": "assistant", "content": msg_final})
             with st.chat_message("assistant", avatar="✂️"):
                 st.markdown(msg_final)
-
-                with col_agenda:
+with col_agenda:
         if st.session_state.ultimo_ticket:
             tk = st.session_state.ultimo_ticket
             st.markdown(f'<div class="ticket-gold"><div style="color:#D4AF37;font-weight:900;font-size:0.85rem;">👑 PASE VIP DE RESERVA</div><div style="font-size:1.35rem;font-weight:900;color:#FFFFFF;margin:4px 0;">{tk["codigo"]}</div><div><strong>Cliente:</strong> {tk["cliente"]}</div><div><strong>Servicio:</strong> {tk["servicio"]}</div><div><strong>Fecha y Hora:</strong> {tk["fecha"]} • {tk["hora"]} hrs</div></div>', unsafe_allow_html=True)
